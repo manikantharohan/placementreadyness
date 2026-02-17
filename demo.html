@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KodNest Premium Build System - Demo</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <header class="top-bar">
+        <div class="top-bar__project">Project Alpha</div>
+        <div class="top-bar__progress">Step 2 / 5</div>
+        <div class="top-bar__status">
+            <span class="badge badge-accent">In Progress</span>
+        </div>
+    </header>
+
+    <!-- Context Header -->
+    <section class="context-header">
+        <h1>Build Your Component</h1>
+        <p class="context-header__subtext">Create a responsive navigation component with clear hierarchy and intuitive interactions.</p>
+    </section>
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+        <!-- Primary Workspace -->
+        <main class="primary-workspace">
+            <div class="card">
+                <h2>Component Preview</h2>
+                <p>This is where your main product interaction happens. The workspace is clean, predictable, and focused.</p>
+                
+                <div style="margin-top: var(--spacing-md);">
+                    <label for="component-name" style="display: block; margin-bottom: var(--spacing-xs); font-weight: var(--font-weight-bold);">Component Name</label>
+                    <input type="text" id="component-name" class="input" placeholder="Enter component name" style="margin-bottom: var(--spacing-md);">
+                </div>
+
+                <div style="margin-top: var(--spacing-md);">
+                    <label for="component-description" style="display: block; margin-bottom: var(--spacing-xs); font-weight: var(--font-weight-bold);">Description</label>
+                    <textarea id="component-description" class="textarea" placeholder="Describe your component"></textarea>
+                </div>
+
+                <div style="margin-top: var(--spacing-md); display: flex; gap: var(--spacing-sm);">
+                    <button class="btn btn-primary">Save Component</button>
+                    <button class="btn btn-secondary">Preview</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Secondary Panel -->
+        <aside class="secondary-panel">
+            <div class="secondary-panel__section">
+                <h3 class="secondary-panel__title">Step Explanation</h3>
+                <p class="secondary-panel__explanation">
+                    Define your component's structure and behavior. Use clear, descriptive names and provide context for how it will be used.
+                </p>
+            </div>
+
+            <div class="secondary-panel__section">
+                <h3 class="secondary-panel__title">Copyable Prompt</h3>
+                <div class="prompt-box">
+                    Create a responsive navigation component with:
+                    - Mobile hamburger menu
+                    - Desktop horizontal layout
+                    - Active state indicators
+                    - Smooth transitions
+                </div>
+                <div class="secondary-panel__actions" style="margin-top: var(--spacing-sm);">
+                    <button class="btn btn-secondary">Copy</button>
+                </div>
+            </div>
+
+            <div class="secondary-panel__section">
+                <h3 class="secondary-panel__title">Actions</h3>
+                <div class="secondary-panel__actions">
+                    <button class="btn btn-primary">Build in Lovable</button>
+                    <button class="btn btn-secondary">It Worked</button>
+                    <button class="btn btn-secondary">Error</button>
+                    <button class="btn btn-secondary">Add Screenshot</button>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Proof Footer -->
+    <footer class="proof-footer">
+        <div class="proof-footer__item">
+            <input type="checkbox" id="proof-ui">
+            <label for="proof-ui" class="proof-footer__label">UI Built</label>
+        </div>
+        <div class="proof-footer__item">
+            <input type="checkbox" id="proof-logic">
+            <label for="proof-logic" class="proof-footer__label">Logic Working</label>
+        </div>
+        <div class="proof-footer__item">
+            <input type="checkbox" id="proof-test">
+            <label for="proof-test" class="proof-footer__label">Test Passed</label>
+        </div>
+        <div class="proof-footer__item">
+            <input type="checkbox" id="proof-deploy">
+            <label for="proof-deploy" class="proof-footer__label">Deployed</label>
+        </div>
+    </footer>
+</body>
+</html>
